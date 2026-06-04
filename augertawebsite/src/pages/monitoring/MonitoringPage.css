@@ -1,0 +1,44 @@
+.monitoring-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    justify-content: center;
+}
+
+.monitoring-page {
+    min-height: 100vh;
+    background-color: #f4f7fb;
+    padding: 3rem;
+}
+
+.monitoring-title {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #3a3a3a;
+    margin-bottom: 2rem;
+}
+
+.monitoring-grid {
+    display: grid;
+    grid-template-rows: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+.monitor-card {
+    background: white;
+    border-radius: 16px;
+    padding: 1.5rem;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+    border-left: 6px solid #004aad;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.monitor-card h2 {
+    font-size: 1.6rem;
+    margin-bottom: 0.5rem;
+    color: #445;
+}
+
+.monitor-card p {
+    color: #444;
+    opacity: 0.85;
+}
